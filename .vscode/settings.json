@@ -1,0 +1,9 @@
+{
+  "python.defaultInterpreterPath": "/opt/anaconda3/bin/python",
+  "jupyter.notebookFileRoot": "${workspaceFolder}",
+  "python.analysis.extraPaths": ["${workspaceFolder}"],
+  "files.exclude": {
+    "**/__pycache__": true,
+    "**/.ipynb_checkpoints": true
+  }
+}
